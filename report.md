@@ -1,0 +1,5 @@
+# Nameclick dogfood report — Frantic bounty #147
+
+- Installed Nameclick from the official Chrome Web Store listing (extension ID hnknkbjoidfdjocmdjjfchiggmgmcojl) in a Chromium browser session. After clicking Add and confirming, the listing page confirmed the installed state with a "This item is already installed" message, and the extension stayed installed.
+- Ran one lookup for GitHub user **torvalds** (Linus Torvalds) through Nameclick's GitHub email finder. It completed with a found result and no sign-in: torvalds@linux-foundation.org, marked Unverified ("This address hasn't been confirmed"), Found 10 Nov 2026, with LinkedIn in/linus-torvalds-1a8a2915 and Finland / Europe-Helsinki on the card. No intermediate candidate or employer question appeared, and the card noted "2 free lookups left today".
+- Specific observation: the result card keeps "Found" (when the record was found) separate from the verification status, so an unverified address is clearly labelled before you copy it — and the page explicitly warns to check the person's current company before using the email, since a stale employer makes the address bounce.
